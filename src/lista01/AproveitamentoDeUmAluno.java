@@ -22,7 +22,7 @@ public class AproveitamentoDeUmAluno {
        } else if(media >=5 && media < 6){
            System.out.println("Classificação E");
        }else{
-           System.out.println("Classificação F");10
+           System.out.println("Classificação F");
        }
        entrada.close();
     }
